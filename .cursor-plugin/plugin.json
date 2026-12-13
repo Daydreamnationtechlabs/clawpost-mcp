@@ -1,0 +1,40 @@
+{
+  "name": "clawpost",
+  "displayName": "Clawpost",
+  "version": "1.0.0",
+  "description": "Post to X, LinkedIn, Facebook, TikTok, Instagram and YouTube (regular videos and Shorts), reply and comment on X, LinkedIn and Facebook, and comment on Reddit, from your own logged-in desktop Chrome through the Clawpost Chrome extension.",
+  "author": {
+    "name": "Daydream Nation Tech Labs"
+  },
+  "publisher": "Daydream Nation Tech Labs",
+  "homepage": "https://clawpost.net",
+  "repository": "https://github.com/Daydreamnationtechlabs/clawpost-mcp",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "clawpost",
+    "claw post",
+    "social media",
+    "posting",
+    "x",
+    "twitter",
+    "linkedin",
+    "facebook",
+    "tiktok",
+    "instagram",
+    "youtube",
+    "youtube shorts",
+    "reddit",
+    "chrome extension",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "clawpost",
+    "social-media",
+    "marketing",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json",
+  "skills": "./skills/"
+}
